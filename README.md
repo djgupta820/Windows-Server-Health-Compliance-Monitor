@@ -1,6 +1,7 @@
 A Windows Server Health & Compliance Monitor is a modular PowerShell-based automation tool designed for system administrators to audit and maintain server fleets.
 
 ## High-Level Architecture
+```
 WindowsHealthMonitor/
 │
 ├── Modules/
@@ -25,3 +26,4 @@ WindowsHealthMonitor/
 └── Logs/
     ├── app.log
     └── transcript.txt
+```
